@@ -1,0 +1,90 @@
+@import "tailwindcss";
+/* @import "tw-animate-css"; */
+
+#root {
+  margin: 0 auto;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+  background: #020618;
+}
+
+::-webkit-scrollbar{
+  /* background-color: #06063d; */
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+  background-color: #06063d;
+}
+
+
+.home-section{
+  background-image: url("./assets/bg1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.fadein{
+  animation: fadein  linear ;
+  /* opacity: 0; */
+  /* transform: translateY(100px) scale(0.5); */
+  animation-timeline: view();
+  animation-range: entry 0;
+}
+
+
+@keyframes fadein {
+  from{
+    opacity: 0;
+    transform: translateY(100px) scale(0.5);
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    scale: 1;
+  }
+
+}
+
+.box{
+  animation: appear 1s linear ;
+
+}
+@keyframes appear {
+  from{
+    opacity: 0;
+    transform: translateY(100px) scale(0.5);
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    scale: 1;
+  }
+
+}
+
+.box{
+  animation: box 5s linear infinite ;
+  
+}
+@keyframes box {
+  0%{
+    box-shadow: 0 0 10px #06063d42;
+  }
+  25%{
+    box-shadow: 0 0 10px #06063d60;
+  }
+  50%{
+    box-shadow: 0 0 10px #06063d42;
+  }
+  75%{
+    box-shadow: 0 0 10px #06063d60;
+  }
+  100%{
+    box-shadow: 0 0 10px #06063d42;
+  }
+  
+}
